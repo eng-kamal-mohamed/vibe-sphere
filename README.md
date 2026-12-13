@@ -638,7 +638,7 @@ If you like this project, please give it a ⭐ on GitHub!
 
 <div align="center">
 
-**Made with ❤️ by [Kamal ABO](https://github.com/KamalABO)**
+**Made with ❤️ by [Kamal mohamed](https://github.com/eng-kamal-mohamed)**
 
 *Building the future of social platforms, one commit at a time.*
 
